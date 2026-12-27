@@ -17,7 +17,7 @@
 	"entrypoints": {
 		"main": [
 			"com.obito.sharingankamui.SharinganKamuiMod"
-		],
+		]
 	},
 	
 	"depends": {
